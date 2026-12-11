@@ -1,0 +1,582 @@
+Provinsi/Kabupaten/Kota/Indonesia
+[Metode Baru] Pengeluaran per Kapita Disesuaikan (Ribu Rupiah/Orang/Tahun)
+2025
+ACEH|11.191
+Simeulue|8.555
+Aceh Singkil|10.227
+Aceh Selatan|9.573
+Aceh Tenggara|9.097
+Aceh Timur|10.284
+Aceh Tengah|12.175
+Aceh Barat|10.937
+Aceh Besar|11.072
+Pidie|11.607
+Bireuen|10.418
+Aceh Utara|9.813
+Aceh Barat Daya|9.922
+Gayo Lues|10.237
+Aceh Tamiang|9.959
+Nagan Raya|9.759
+Aceh Jaya|11.324
+Bener Meriah|12.657
+Pidie Jaya|11.543
+Kota Banda Aceh|18.356
+Kota Sabang|13.040
+Kota Langsa|13.510
+Kota Lhokseumawe|13.071
+Kota Subulussalam|8.910
+SUMATERA UTARA|11.898
+Nias|8.115
+Mandailing Natal|11.100
+Tapanuli Selatan|12.557
+Tapanuli Tengah|11.687
+Tapanuli Utara|12.643
+Toba Samosir / Toba|13.333
+Labuhan Batu|12.537
+Asahan|12.760
+Simalungun|12.585
+Dairi|11.794
+Karo|13.583
+Deli Serdang|13.697
+Langkat|12.452
+Nias Selatan|8.082
+Humbang Hasundutan|9.097
+Pakpak Bharat|9.462
+Samosir|10.057
+Serdang Bedagai|12.429
+Batu Bara|11.747
+Padang Lawas Utara|11.371
+Padang Lawas|10.258
+Labuhan Batu Selatan|12.797
+Labuhan Batu Utara|13.347
+Nias Utara|7.606
+Nias Barat|7.032
+Kota Sibolga|13.317
+Kota Tanjung Balai|12.726
+Kota Pematang Siantar|13.783
+Kota Tebing Tinggi|14.499
+Kota Medan|16.489
+Kota Binjai|12.409
+Kota Padangsidimpuan|12.274
+Kota Gunungsitoli|9.477
+SUMATERA BARAT|12.041
+Kepulauan Mentawai|7.451
+Pesisir Selatan|10.633
+Solok|11.318
+Sijunjung|11.829
+Tanah Datar|11.552
+Padang Pariaman|12.089
+Agam|11.034
+Lima Puluh Kota|10.917
+Pasaman|9.418
+Solok Selatan|11.542
+Dharmasraya|12.604
+Pasaman Barat|10.231
+Kota Padang|15.957
+Kota Solok|13.504
+Kota Sawah Lunto|11.501
+Kota Padang Panjang|12.148
+Kota Bukittinggi|14.579
+Kota Payakumbuh|14.536
+Kota Pariaman|14.261
+RIAU|12.233
+Kuantan Singingi|11.400
+Indragiri Hulu|11.495
+Indragiri Hilir|11.248
+Pelalawan|13.052
+Siak|13.546
+Kampar|12.200
+Rokan Hulu|10.769
+Bengkalis|12.521
+Rokan Hilir|10.895
+Kepulauan Meranti|9.380
+Kota Pekanbaru|15.610
+Kota Dumai|13.369
+JAMBI|12.018
+Kerinci|11.650
+Merangin|11.847
+Sarolangun|13.030
+Batang Hari|11.219
+Muaro Jambi|10.579
+Tanjung Jabung Timur|10.626
+Tanjung Jabung Barat|11.266
+Tebo|11.791
+Bungo|13.182
+Kota Jambi|13.706
+Kota Sungai Penuh|11.994
+SUMATERA SELATAN|12.416
+Ogan Komering Ulu|11.700
+Ogan Komering Ilir|12.547
+Muara Enim|12.646
+Lahat|11.620
+Musi Rawas|11.407
+Musi Banyuasin|11.790
+Banyu Asin|11.638
+Ogan Komering Ulu Selatan|10.010
+Ogan Komering Ulu Timur|13.154
+Ogan Ilir|12.445
+Empat Lawang|11.315
+Penukal Abab Lematang Ilir|9.965
+Musi Rawas Utara|11.460
+Kota Palembang|16.725
+Kota Prabumulih|14.342
+Kota Pagar Alam|10.610
+Kota Lubuklinggau|15.090
+BENGKULU|12.197
+Bengkulu Selatan|11.518
+Rejang Lebong|11.824
+Bengkulu Utara|12.045
+Kaur|10.180
+Seluma|9.919
+Mukomuko|12.055
+Lebong|12.776
+Kepahiang|11.010
+Bengkulu Tengah|10.973
+Kota Bengkulu|15.971
+LAMPUNG|11.683
+Lampung Barat|11.612
+Tanggamus|10.888
+Lampung Selatan|11.540
+Lampung Timur|11.670
+Lampung Tengah|12.975
+Lampung Utara|10.160
+Way Kanan|10.831
+Tulangbawang|12.513
+Pesawaran|9.638
+Pringsewu|11.950
+Mesuji|9.843
+Tulang Bawang Barat|10.032
+Pesisir Barat|9.879
+Kota Bandar Lampung|14.270
+Kota Metro|13.380
+KEP. BANGKA BELITUNG|13.837
+Bangka|13.411
+Belitung|14.559
+Bangka Barat|13.380
+Bangka Tengah|13.768
+Bangka Selatan|12.920
+Belitung Timur|12.694
+Kota Pangkal Pinang|16.856
+KEPULAUAN RIAU|15.881
+Karimun|13.649
+Bintan|15.303
+Natuna|15.683
+Lingga|13.108
+Kepulauan Anambas|13.141
+Kota Batam|19.944
+Kota Tanjung Pinang|16.838
+DKI JAKARTA|20.676
+Kep. Seribu|14.691
+Kota Jakarta Selatan|26.387
+Kota Jakarta Timur|19.824
+Kota Jakarta Pusat|19.309
+Kota Jakarta Barat|22.831
+Kota Jakarta Utara|20.584
+JAWA BARAT|12.447
+Bogor|11.933
+Sukabumi|10.244
+Cianjur|9.173
+Bandung|11.619
+Garut|9.479
+Tasikmalaya|9.258
+Ciamis|10.406
+Kuningan|10.707
+Cirebon|11.769
+Majalengka|11.094
+Sumedang|11.963
+Indramayu|11.316
+Subang|12.144
+Purwakarta|13.400
+Karawang|13.251
+Bekasi|13.004
+Bandung Barat|9.862
+Pangandaran|9.995
+Kota Bogor|13.571
+Kota Sukabumi|12.692
+Kota Bandung|19.280
+Kota Cirebon|13.341
+Kota Bekasi|17.216
+Kota Depok|17.279
+Kota Cimahi|13.697
+Kota Tasikmalaya|11.849
+Kota Banjar|12.222
+JAWA TENGAH|12.746
+Cilacap|12.371
+Banyumas|13.301
+Purbalingga|11.949
+Banjarnegara|10.992
+Kebumen|10.658
+Purworejo|12.085
+Wonosobo|12.552
+Magelang|11.343
+Boyolali|14.594
+Klaten|13.948
+Sukoharjo|13.238
+Wonogiri|10.938
+Karanganyar|13.244
+Sragen|14.461
+Grobogan|11.991
+Blora|11.240
+Rembang|12.189
+Pati|12.186
+Kudus|12.842
+Jepara|12.242
+Demak|12.014
+Semarang|13.923
+Temanggung|10.995
+Kendal|13.721
+Batang|11.424
+Pekalongan|12.185
+Pemalang|10.521
+Tegal|11.498
+Brebes|11.853
+Kota Magelang|14.023
+Kota Surakarta|16.883
+Kota Salatiga|17.523
+Kota Semarang|17.402
+Kota Pekalongan|14.988
+Kota Tegal|14.801
+D I YOGYAKARTA|15.855
+Kulon Progo|11.499
+Bantul|17.240
+Gunung Kidul|11.006
+Sleman|18.231
+Kota Yogyakarta|21.104
+JAWA TIMUR|13.509
+Pacitan|10.756
+Ponorogo|11.561
+Trenggalek|11.322
+Tulungagung|12.505
+Blitar|12.633
+Kediri|12.968
+Malang|11.681
+Lumajang|10.603
+Jember|11.147
+Banyuwangi|13.963
+Bondowoso|12.192
+Situbondo|11.713
+Probolinggo|12.749
+Pasuruan|12.117
+Sidoarjo|16.366
+Mojokerto|14.525
+Jombang|12.976
+Nganjuk|14.068
+Madiun|13.325
+Magetan|13.515
+Ngawi|12.837
+Bojonegoro|11.796
+Tuban|12.117
+Lamongan|12.963
+Gresik|14.983
+Bangkalan|10.265
+Sampang|10.030
+Pamekasan|10.206
+Sumenep|10.631
+Kota Kediri|14.284
+Kota Blitar|15.586
+Kota Malang|18.596
+Kota Probolinggo|14.134
+Kota Pasuruan|15.289
+Kota Mojokerto|15.374
+Kota Madiun|18.173
+Kota Surabaya|20.679
+Kota Batu|14.807
+BANTEN|13.498
+Pandeglang|9.923
+Lebak|10.165
+Tangerang|13.625
+Serang|12.065
+Kota Tangerang|16.058
+Kota Cilegon|14.759
+Kota Serang|15.250
+Kota Tangerang Selatan|17.396
+BALI|15.383
+Jembrana|13.113
+Tabanan|15.752
+Badung|19.004
+Gianyar|16.244
+Klungkung|13.023
+Bangli|12.447
+Karangasem|11.676
+Buleleng|14.827
+Kota Denpasar|21.185
+NUSA TENGGARA BARAT|11.922
+Lombok Barat|12.544
+Lombok Tengah|11.870
+Lombok Timur|10.851
+Sumbawa|10.716
+Dompu|10.230
+Bima|9.821
+Sumbawa Barat|12.983
+Lombok Utara|10.502
+Kota Mataram|16.851
+Kota Bima|12.623
+NUSA TENGGARA TIMUR|8.735
+Sumba Barat|8.530
+Sumba Timur|10.619
+Kupang|8.745
+Timor Tengah Selatan|7.951
+Timor Tengah Utara|7.364
+Belu|8.354
+Alor|8.022
+Lembata|8.397
+Flores Timur|8.700
+Sikka|9.219
+Ende|10.126
+Ngada|9.827
+Manggarai|8.423
+Rote Ndao|7.652
+Manggarai Barat|8.351
+Sumba Tengah|6.965
+Sumba Barat Daya|7.588
+Nagekeo|9.213
+Manggarai Timur|6.745
+Sabu Raijua|6.452
+Malaka|7.067
+Kota Kupang|14.262
+KALIMANTAN BARAT|10.689
+Sambas|11.939
+Bengkayang|10.462
+Landak|9.104
+Mempawah|9.518
+Sanggau|9.990
+Ketapang|10.826
+Sintang|9.993
+Kapuas Hulu|8.765
+Sekadau|8.862
+Melawi|9.799
+Kayong Utara|9.306
+Kubu Raya|10.500
+Kota Pontianak|16.725
+Kota Singkawang|13.344
+KALIMANTAN TENGAH|12.612
+Kotawaringin Barat|14.507
+Kotawaringin Timur|13.434
+Kapuas|12.602
+Barito Selatan|12.736
+Barito Utara|11.534
+Sukamara|10.178
+Lamandau|12.498
+Seruyan|10.620
+Katingan|11.781
+Pulang Pisau|11.545
+Gunung Mas|12.215
+Barito Timur|13.018
+Murung Raya|11.776
+Kota Palangka Raya|15.469
+KALIMANTAN SELATAN|13.757
+Tanah Laut|12.986
+Kotabaru|13.163
+Banjar|14.101
+Barito Kuala|11.469
+Tapin|13.381
+Hulu Sungai Selatan|14.453
+Hulu Sungai Tengah|13.608
+Hulu Sungai Utara|11.168
+Tabalong|13.541
+Tanah Bumbu|13.380
+Balangan|12.675
+Kota Banjarmasin|16.013
+Kota Banjar Baru|15.361
+KALIMANTAN TIMUR|14.254
+Paser|12.709
+Kutai Barat|12.251
+Kutai Kartanegara|13.365
+Kutai Timur|12.755
+Berau|14.582
+Penajam Paser Utara|13.636
+Mahakam Ulu|9.381
+Kota Balikpapan|17.482
+Kota Samarinda|16.345
+Kota Bontang|18.861
+KALIMANTAN UTARA|10.568
+Malinau|11.436
+Bulungan|10.997
+Tana Tidung|9.037
+Nunukan|8.598
+Kota Tarakan|12.961
+SULAWESI UTARA|12.450
+Bolaang Mongondow|11.756
+Minahasa|14.035
+Kepulauan Sangihe|12.839
+Kepulauan Talaud|9.953
+Minahasa Selatan|12.986
+Minahasa Utara|12.846
+Bolaang Mongondow Utara|10.434
+Siau Tagulandang Biaro|9.335
+Minahasa Tenggara|11.981
+Bolaang Mongondow Selatan|10.519
+Bolaang Mongondow Timur|10.600
+Kota Manado|15.755
+Kota Bitung|13.804
+Kota Tomohon|13.503
+Kota Kotamobagu|12.337
+SULAWESI TENGAH|10.934
+Banggai Kepulauan|8.723
+Banggai|11.000
+Morowali|12.527
+Poso|10.314
+Donggala|9.337
+Toli-Toli|9.295
+Buol|9.410
+Parigi Moutong|11.194
+Tojo Una-Una|9.200
+Sigi|9.659
+Banggai Laut|9.184
+Morowali Utara|10.258
+Kota Palu|16.269
+SULAWESI SELATAN|12.773
+Kepulauan Selayar|10.589
+Bulukumba|12.456
+Bantaeng|13.310
+Jeneponto|10.691
+Takalar|12.014
+Gowa|11.103
+Sinjai|11.111
+Maros|12.709
+Pangkajene dan Kepulauan|13.209
+Barru|12.559
+Bone|10.538
+Soppeng|10.929
+Wajo|13.957
+Sidenreng Rappang|13.604
+Pinrang|13.419
+Enrekang|12.571
+Luwu|11.634
+Tana Toraja|8.595
+Luwu Utara|13.390
+Luwu Timur|14.381
+Toraja Utara|9.753
+Kota Makasar|18.878
+Kota Parepare|15.408
+Kota Palopo|14.837
+SULAWESI TENGGARA|10.992
+Buton|8.607
+Muna|9.526
+Konawe|11.763
+Kolaka|13.941
+Konawe Selatan|10.574
+Bombana|9.957
+Wakatobi|11.199
+Kolaka Utara|11.941
+Buton Utara|9.119
+Konawe Utara|11.104
+Kolaka Timur|9.420
+Konawe Kepulauan|8.286
+Muna Barat|8.858
+Buton Tengah|8.825
+Buton Selatan|8.684
+Kota Kendari|16.002
+Kota Baubau|12.260
+GORONTALO|11.937
+Boalemo|10.720
+Gorontalo|11.110
+Pohuwato|11.872
+Bone Bolango|11.935
+Gorontalo Utara|10.678
+Kota Gorontalo|14.285
+SULAWESI BARAT|10.516
+Majene|11.299
+Polewali Mandar|9.999
+Mamasa|8.779
+Mamuju|10.682
+Mamuju Utara / Pasangkayu|12.644
+Mamuju Tengah|9.484
+MALUKU|9.900
+Maluku Tenggara Barat / Kepulauan Tanimbar|7.342
+Maluku Tenggara|8.738
+Maluku Tengah|11.532
+Buru|11.562
+Kepulauan Aru|8.650
+Seram Bagian Barat|9.854
+Seram Bagian Timur|10.204
+Maluku Barat Daya|7.776
+Buru Selatan|8.664
+Kota Ambon|15.549
+Kota Tual|8.401
+MALUKU UTARA|9.613
+Halmahera Barat|8.705
+Halmahera Tengah|9.361
+Kepulauan Sula|8.251
+Halmahera Selatan|8.515
+Halmahera Utara|8.815
+Halmahera Timur|9.227
+Pulau Morotai|7.775
+Pulau Taliabu|7.503
+Kota Ternate|14.945
+Kota Tidore Kepulauan|9.539
+PAPUA BARAT|9.115
+Fakfak|8.401
+Kaimana|9.481
+Teluk Wondama|9.192
+Teluk Bintuni|10.799
+Manokwari|13.364
+Sorong Selatan|-
+Sorong|-
+Raja Ampat|-
+Tambrauw|-
+Maybrat|-
+Manokwari Selatan|6.373
+Pegunungan Arfak|6.043
+Kota Sorong|-
+PAPUA BARAT DAYA|9.076
+Raja Ampat|9.109
+Sorong|8.617
+Sorong Selatan|7.227
+Maybrat|6.074
+Tambrauw|5.827
+Kota Sorong|14.664
+PAPUA|11.342
+Merauke|-
+Jayawijaya|-
+Jayapura|11.088
+Nabire|-
+Kepulauan Yapen|8.752
+Biak Numfor|10.823
+Paniai|-
+Puncak Jaya|-
+Mimika|-
+Boven Digoel|-
+Mappi|-
+Asmat|-
+Yahukimo|-
+Pegunungan Bintang|-
+Tolikara|-
+Sarmi|7.713
+Keerom|10.109
+Waropen|7.960
+Supiori|6.786
+Mamberamo Raya|5.568
+Nduga|-
+Lanny Jaya|-
+Mamberamo Tengah|-
+Yalimo|-
+Puncak|-
+Dogiyai|-
+Intan Jaya|-
+Deiyai|-
+Kota Jayapura|15.522
+PAPUA SELATAN|9.983
+Merauke|11.260
+Boven Digoel|8.796
+Mappi|7.364
+Asmat|6.495
+PAPUA TENGAH|8.036
+Mimika|12.745
+Dogiyai|6.856
+Deiyai|5.743
+Nabire|10.093
+Paniai|7.719
+Intan Jaya|6.622
+Puncak|6.496
+Puncak Jaya|6.194
+PAPUA PEGUNUNGAN|5.861
+Nduga|4.773
+Jayawijaya|8.750
+Lanny Jaya|5.102
+Tolikara|5.802
+Mamberamo Tengah|5.119
+Yalimo|5.305
+Yahukimo|5.997
+Pegunungan Bintang|6.300
+INDONESIA|12.802
